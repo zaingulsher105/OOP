@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="HMS/HMS.csproj" Id="4e7a875f-b9b8-42fe-bc5b-1648b17cb1e8" />
+  <Project Path="HMS.Desktop/HMS.Desktop.csproj" Id="9b3e2f41-6c74-4d12-8a95-3e1f7b20d41a" />
+</Solution>

@@ -1,0 +1,16 @@
+F:\HMS Projwct\HMS Projwct\HMS.Desktop\bin\Debug\Doctors Data.txt
+F:\HMS Projwct\HMS Projwct\HMS.Desktop\bin\Debug\Patients Data.txt
+F:\HMS Projwct\HMS Projwct\HMS.Desktop\bin\Debug\HMS.Desktop.exe.config
+F:\HMS Projwct\HMS Projwct\HMS.Desktop\bin\Debug\HMS.Desktop.exe
+F:\HMS Projwct\HMS Projwct\HMS.Desktop\bin\Debug\HMS.Desktop.pdb
+F:\HMS Projwct\HMS Projwct\HMS.Desktop\obj\Debug\HMS.Desktop.csproj.AssemblyReference.cache
+F:\HMS Projwct\HMS Projwct\HMS.Desktop\obj\Debug\HMS.Desktop.csproj.CoreCompileInputs.cache
+F:\HMS Projwct\HMS Projwct\HMS.Desktop\obj\Debug\HMS.Desktop.exe
+F:\HMS Projwct\HMS Projwct\HMS.Desktop\obj\Debug\HMS.Desktop.pdb
+C:\Users\Mass Laptop\Programming\2nd semester\HMS Projwct Desktop\HMS Projwct\HMS Projwct\HMS.Desktop\obj\Debug\HMS.Desktop.csproj.AssemblyReference.cache
+C:\Users\Mass Laptop\Programming\2nd semester\HMS Projwct Desktop\HMS Projwct\HMS Projwct\HMS.Desktop\obj\Debug\HMS.Desktop.Forms.AdminLoginForm.resources
+C:\Users\Mass Laptop\Programming\2nd semester\HMS Projwct Desktop\HMS Projwct\HMS Projwct\HMS.Desktop\obj\Debug\HMS.Desktop.Forms.BillingForm.resources
+C:\Users\Mass Laptop\Programming\2nd semester\HMS Projwct Desktop\HMS Projwct\HMS Projwct\HMS.Desktop\obj\Debug\HMS.Desktop.csproj.GenerateResource.cache
+C:\Users\Mass Laptop\Programming\2nd semester\HMS Projwct Desktop\HMS Projwct\HMS Projwct\HMS.Desktop\obj\Debug\HMS.Desktop.csproj.CoreCompileInputs.cache
+C:\Users\Mass Laptop\Programming\2nd semester\HMS Projwct Desktop\HMS Projwct\HMS Projwct\HMS.Desktop\obj\Debug\HMS.Desktop.exe
+C:\Users\Mass Laptop\Programming\2nd semester\HMS Projwct Desktop\HMS Projwct\HMS Projwct\HMS.Desktop\obj\Debug\HMS.Desktop.pdb
