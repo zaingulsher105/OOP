@@ -1,0 +1,18 @@
+C:\Users\wajid\OneDrive\Desktop\Semester-2\OOPS\Week-11\SpaceShooter\SpaceShooter\bin\Debug\SpaceShooter.exe.config
+C:\Users\wajid\OneDrive\Desktop\Semester-2\OOPS\Week-11\SpaceShooter\SpaceShooter\bin\Debug\SpaceShooter.exe
+C:\Users\wajid\OneDrive\Desktop\Semester-2\OOPS\Week-11\SpaceShooter\SpaceShooter\bin\Debug\SpaceShooter.pdb
+C:\Users\wajid\OneDrive\Desktop\Semester-2\OOPS\Week-11\SpaceShooter\SpaceShooter\obj\Debug\SpaceShooter.csproj.AssemblyReference.cache
+C:\Users\wajid\OneDrive\Desktop\Semester-2\OOPS\Week-11\SpaceShooter\SpaceShooter\obj\Debug\SpaceShooter.Properties.Resources.resources
+C:\Users\wajid\OneDrive\Desktop\Semester-2\OOPS\Week-11\SpaceShooter\SpaceShooter\obj\Debug\SpaceShooter.csproj.GenerateResource.cache
+C:\Users\wajid\OneDrive\Desktop\Semester-2\OOPS\Week-11\SpaceShooter\SpaceShooter\obj\Debug\SpaceShooter.csproj.CoreCompileInputs.cache
+C:\Users\wajid\OneDrive\Desktop\Semester-2\OOPS\Week-11\SpaceShooter\SpaceShooter\obj\Debug\SpaceShooter.exe
+C:\Users\wajid\OneDrive\Desktop\Semester-2\OOPS\Week-11\SpaceShooter\SpaceShooter\obj\Debug\SpaceShooter.pdb
+C:\Users\wajid\OneDrive\Desktop\Semester-2\OOPS\Week-11\SpaceShooter\SpaceShooter\bin\Debug\EZInput.dll
+C:\Users\wajid\OneDrive\Desktop\Semester-2\OOPS\Week-11\SpaceShooter\SpaceShooter\bin\Debug\EZInput.xml
+C:\Users\wajid\OneDrive\Desktop\Semester-2\OOPS\Week-11\SpaceShooter\SpaceShooter\obj\Debug\SpaceSho.6D435337.Up2Date
+C:\Users\wajid\OneDrive\Desktop\Semester-2\OOPS\Week-11\SpaceShooter\SpaceShooter\obj\Debug\SpaceShooter.GameOver.resources
+C:\Users\wajid\OneDrive\Desktop\Semester-2\OOPS\Week-11\SpaceShooter\SpaceShooter\obj\Debug\SpaceShooter.Game.resources
+C:\Users\wajid\OneDrive\Desktop\Semester-2\OOPS\Week-11\SpaceShooter\SpaceShooter\obj\Debug\SpaceShooter.StartForm.resources
+C:\Users\Mass Laptop\OneDrive\Desktop\SpaceShooter\SpaceShooter\SpaceShooter\obj\Debug\SpaceShooter.csproj.AssemblyReference.cache
+C:\Users\Mass Laptop\OneDrive\Desktop\SpaceShooter\SpaceShooter\SpaceShooter\obj\Debug\SpaceShooter.exe
+C:\Users\Mass Laptop\OneDrive\Desktop\SpaceShooter\SpaceShooter\SpaceShooter\obj\Debug\SpaceShooter.pdb
